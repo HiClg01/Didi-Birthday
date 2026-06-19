@@ -9,31 +9,7 @@
     "skipLibCheck": true,
     "outDir": "dist",
     "rootDir": ".",
-    "ignoreDeprecations": "6.0",
-    "baseUrl": ".",
-    "paths": {
-      "@core/*": [
-        "src/core/*"
-      ],
-      "@scenes/*": [
-        "src/scenes/*"
-      ],
-      "@systems/*": [
-        "src/systems/*"
-      ],
-      "@components/*": [
-        "src/components/*"
-      ],
-      "@content/*": [
-        "src/content/*"
-      ],
-      "@utils/*": [
-        "src/utils/*"
-      ],
-      "@shaders/*": [
-        "src/shaders/*"
-      ]
-    }
+    "forceConsistentCasingInFileNames": true
   },
   "include": [
     "src"

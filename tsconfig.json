@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "baseUrl": ".",
+    "paths": {
+      "@core/*": [
+        "src/core/*"
+      ],
+      "@scenes/*": [
+        "src/scenes/*"
+      ],
+      "@systems/*": [
+        "src/systems/*"
+      ],
+      "@components/*": [
+        "src/components/*"
+      ],
+      "@content/*": [
+        "src/content/*"
+      ],
+      "@utils/*": [
+        "src/utils/*"
+      ],
+      "@shaders/*": [
+        "src/shaders/*"
+      ]
+    }
+  },
+  "include": [
+    "src"
+  ]
+}

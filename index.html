@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reverie</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Cormorant+Infant:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400&family=Dancing+Script:wght@400;600&family=La+Belle+Aurore&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Shadows+Into+Light&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --void-black: #050507;
+      --deep-space: #0D1020;
+      --door-glow: #FFD79A;
+      --night-sky: #121735;
+      --aurora-indigo: #252E6E;
+      --moon-lavender: #7C6CF7;
+      --dream-teal: #57D6C6;
+      --firefly-gold: #FFC96B;
+      --starlight: #FFF9F2;
+      --midnight-moss: #10231B;
+      --biolume-teal: #5EE5D2;
+      --rose-glow: #E7A4B5;
+      --moon-cream: #FFF5EA;
+      --walnut-shadow: #1A1410;
+      --aged-paper: #F7ECD8;
+      --candle-amber: #FFB95E;
+      --astral-navy: #10182E;
+      --constellation-gold: #FFD36E;
+      --nebula-violet: #7A64F2;
+      --aurora-cyan: #74E9FF;
+      --paper-ivory: #FFF7ED;
+      --soft-ink: #2C211B;
+      --dawn-gold: #FFD89B;
+      --sunrise-peach: #FFC7A5;
+
+      --font-display: 'Cormorant Infant', serif;
+      --font-body: 'DM Sans', sans-serif;
+      --font-hand: 'Caveat', cursive;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      background: var(--void-black);
+      color: var(--starlight);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+    }
+
+    #app {
+      width: 100%;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    #aurora-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    #particle-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    #scene-layer {
+      position: relative;
+      z-index: 2;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="app">
+    <canvas id="aurora-canvas"></canvas>
+    <canvas id="particle-canvas"></canvas>
+    <div id="scene-layer"></div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

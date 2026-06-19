@@ -34,7 +34,7 @@ export class EntryScene {
         })
 
         // Audio element
-        this.bgm = new Audio('/audio/pehla_pyaar.mp3')
+        this.bgm = new Audio('/audio/photograph.mp3')
         this.bgm.loop = true
 
         // Button
